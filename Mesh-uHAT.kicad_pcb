@@ -535,6 +535,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C411293"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f4c0c2d-8788-4a55-90e5-229fcf1b82d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6099c3e1-9d18-42d2-8467-5073483e89b5")
 		(sheetname "/")
 		(sheetfile "Mesh-uHAT.kicad_sch")
