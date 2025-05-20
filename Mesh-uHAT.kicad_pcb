@@ -325,6 +325,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "273a3c08-958b-49a6-b05b-f22e376a2aea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/535d294a-dfa1-4810-94f7-ad6d3b91effe")
 		(sheetname "/")
@@ -546,7 +558,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C59461"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1233,6 +1245,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C20917"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "88a755cb-b571-44e0-8ea3-3c3cd495c375")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/532b4726-93ac-4862-8c21-cd07bdafbabf")
 		(sheetname "/")
@@ -1559,6 +1583,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "69a75577-de69-4aa7-bb3e-48ae99ff950b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4d6884d6-d84d-4f7b-a467-b6017144e031")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1957,6 +1993,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a0952b2b-48b8-4eb9-8b0c-c77b5f3a9290")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C20917"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "190fabb6-7b59-458e-9aa0-c78da141ff14")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2598,6 +2646,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cea47ca4-45fe-49a6-a174-ee8b8414b95c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/6b8839cb-65fa-47ee-8a59-9db037b4fb7e")
 		(sheetname "/")
@@ -2908,7 +2968,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C59461"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3209,6 +3269,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "018c3b7a-bd6b-4395-a2d7-44634efd8387")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/787e72b0-d07e-4eb5-9f46-b76d17c98b0c")
 		(sheetname "/")
@@ -3437,7 +3509,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "a733bcc9-1d50-4e1b-b072-e6391585d04e")
+			(uuid "1c684891-b255-4a5f-a787-9b48a5a5dd78")
 		)
 		(fp_line
 			(start -3.87 1.33)
@@ -3447,7 +3519,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "127cfbf6-ab77-48bd-9940-0ffc95a7313f")
+			(uuid "283073de-1e5a-424c-8e81-cd2a2d39a31e")
 		)
 		(fp_line
 			(start -1.27 1.33)
@@ -3457,7 +3529,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "42b36e64-12ff-49cd-b98d-fdf6b5f9958a")
+			(uuid "7ece54a8-8ca4-4a86-b3f4-ef16606d2d8f")
 		)
 		(fp_line
 			(start 0 1.33)
@@ -3467,7 +3539,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "fe9c2bc4-f75c-4543-b13e-427b8da0ef42")
+			(uuid "3df0bbf9-1b1c-4b81-ab93-e6231296b998")
 		)
 		(fp_line
 			(start 1.33 1.33)
@@ -3477,7 +3549,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "71983006-24bb-47d7-8862-94a8f84f0192")
+			(uuid "9a1c159d-b274-4bdb-b533-3d10385c9c63")
 		)
 		(fp_line
 			(start -1.27 -1.27)
@@ -3487,7 +3559,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "fe6d435f-6387-430a-ab09-42bc5dfd359d")
+			(uuid "d0c4b354-4373-4e0a-a158-973c290b958c")
 		)
 		(fp_line
 			(start 1.33 -1.27)
@@ -3497,7 +3569,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "7e55d482-ca71-40f0-a983-38dce5bd8c03")
+			(uuid "aa3b97bc-f2c0-485f-a333-fd002d7c01af")
 		)
 		(fp_line
 			(start -3.87 -49.59)
@@ -3507,7 +3579,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "8c1957ac-7e45-4448-8ac5-950e9cf4d24b")
+			(uuid "111bfbd9-e9a1-430b-ac9e-b4de5a13020c")
 		)
 		(fp_line
 			(start -4.34 1.8)
@@ -3517,7 +3589,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "1793bf2b-12eb-45b0-b61c-ab991baa2ee1")
+			(uuid "e74f6f76-0242-4f51-9c27-42de72cfd11f")
 		)
 		(fp_line
 			(start 1.76 1.8)
@@ -3527,7 +3599,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "41126868-6127-4cc7-8e93-cefb82f090b8")
+			(uuid "251b49a0-9f52-4ec5-8c77-a0146c2e6ea0")
 		)
 		(fp_line
 			(start -4.34 -50)
@@ -3537,7 +3609,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "3d3d5dc0-f90a-4920-b7d0-3d3d781dad99")
+			(uuid "43bf7a09-ba47-4c8a-a36c-100d20028e63")
 		)
 		(fp_line
 			(start 1.76 -50)
@@ -3547,7 +3619,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "c1a52ce8-d2c8-4943-adde-7b51465be6af")
+			(uuid "0914f8d1-6d8a-4cdb-a160-02d6320e99e2")
 		)
 		(fp_line
 			(start -3.81 1.27)
@@ -3557,7 +3629,7 @@
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "ff774c41-1862-4799-91e1-f807624a33b7")
+			(uuid "f4c75a1a-f816-49a6-8cd0-122a8ae775ca")
 		)
 		(fp_line
 			(start 0.27 1.27)
@@ -3567,7 +3639,7 @@
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "ca61413c-4c38-4e45-a16e-28d631453978")
+			(uuid "08022dc6-dd78-46ef-bfb1-0c8ff54f1d61")
 		)
 		(fp_line
 			(start 1.27 0.27)
@@ -3577,7 +3649,7 @@
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "a5474825-8a14-4c66-96c1-f63ecf8565f6")
+			(uuid "a4a1b6c3-6cf3-4d40-9490-ad296dddcf52")
 		)
 		(fp_line
 			(start -3.81 -49.53)
@@ -3587,7 +3659,7 @@
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "a89c0ee1-3c4f-488c-a923-6bc269e9e04b")
+			(uuid "f8eca3d8-213d-497f-847e-8fdf4ab0b54b")
 		)
 		(fp_line
 			(start 1.27 -49.53)
@@ -3597,7 +3669,7 @@
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "332ca593-978e-4a7c-ab33-39ef81df2de1")
+			(uuid "2733f72b-d46f-40e4-a977-f6db01eb9252")
 		)
 		(fp_text user "${REFERENCE}"
 			(at -1.27 -24.13 180)
@@ -3622,7 +3694,7 @@
 			(pintype "passive")
 			(uuid "b3c8572a-b6e5-439c-95c3-cb34c105369f")
 		)
-		(pad "2" thru_hole oval
+		(pad "2" thru_hole circle
 			(at -2.54 0 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3633,7 +3705,7 @@
 			(pintype "passive")
 			(uuid "22250327-7b3f-4299-8ebb-58fbc55394d1")
 		)
-		(pad "3" thru_hole oval
+		(pad "3" thru_hole circle
 			(at 0 -2.54 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3644,7 +3716,7 @@
 			(pintype "passive")
 			(uuid "77ff8afd-efcd-4a57-8560-37cffa45d17d")
 		)
-		(pad "4" thru_hole oval
+		(pad "4" thru_hole circle
 			(at -2.54 -2.54 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3655,7 +3727,7 @@
 			(pintype "passive")
 			(uuid "e526c7c4-9621-44a9-894e-fff94e906191")
 		)
-		(pad "5" thru_hole oval
+		(pad "5" thru_hole circle
 			(at 0 -5.08 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3666,7 +3738,7 @@
 			(pintype "passive")
 			(uuid "098f0e8e-9bd5-450d-a32c-6a5d9120be0b")
 		)
-		(pad "6" thru_hole oval
+		(pad "6" thru_hole circle
 			(at -2.54 -5.08 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3677,7 +3749,7 @@
 			(pintype "passive")
 			(uuid "42977caa-ff3d-4a75-9cea-4b3725d87be3")
 		)
-		(pad "7" thru_hole oval
+		(pad "7" thru_hole circle
 			(at 0 -7.62 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3688,7 +3760,7 @@
 			(pintype "passive")
 			(uuid "74702b17-ca27-4075-9101-1dc151abb2a6")
 		)
-		(pad "8" thru_hole oval
+		(pad "8" thru_hole circle
 			(at -2.54 -7.62 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3699,7 +3771,7 @@
 			(pintype "passive")
 			(uuid "e591652e-303e-4b71-a3ae-9c48143f15e3")
 		)
-		(pad "9" thru_hole oval
+		(pad "9" thru_hole circle
 			(at 0 -10.16 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3710,7 +3782,7 @@
 			(pintype "passive")
 			(uuid "9963eed9-2aad-4c3c-8ccc-c43eacea396e")
 		)
-		(pad "10" thru_hole oval
+		(pad "10" thru_hole circle
 			(at -2.54 -10.16 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3721,7 +3793,7 @@
 			(pintype "passive")
 			(uuid "20ae0065-3d3c-46ae-ad9a-682bb0628039")
 		)
-		(pad "11" thru_hole oval
+		(pad "11" thru_hole circle
 			(at 0 -12.7 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3732,7 +3804,7 @@
 			(pintype "passive")
 			(uuid "d2d2f78d-9825-496c-957f-31f6723f16b5")
 		)
-		(pad "12" thru_hole oval
+		(pad "12" thru_hole circle
 			(at -2.54 -12.7 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3743,7 +3815,7 @@
 			(pintype "passive")
 			(uuid "59bb483d-47fc-40ba-97d1-d4844df0883e")
 		)
-		(pad "13" thru_hole oval
+		(pad "13" thru_hole circle
 			(at 0 -15.24 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3754,7 +3826,7 @@
 			(pintype "passive")
 			(uuid "b29e4984-ee62-4ac2-b96a-445bc4cd4948")
 		)
-		(pad "14" thru_hole oval
+		(pad "14" thru_hole circle
 			(at -2.54 -15.24 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3765,7 +3837,7 @@
 			(pintype "passive")
 			(uuid "9cb274dc-0f00-4ce3-b8a3-35e2155e3c0a")
 		)
-		(pad "15" thru_hole oval
+		(pad "15" thru_hole circle
 			(at 0 -17.78 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3776,7 +3848,7 @@
 			(pintype "passive")
 			(uuid "074c06c9-caa8-46eb-8900-821bf6ccd644")
 		)
-		(pad "16" thru_hole oval
+		(pad "16" thru_hole circle
 			(at -2.54 -17.78 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3787,7 +3859,7 @@
 			(pintype "passive")
 			(uuid "d03dcac8-cfdd-4d5a-b310-ddd584db3c70")
 		)
-		(pad "17" thru_hole oval
+		(pad "17" thru_hole circle
 			(at 0 -20.32 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3798,7 +3870,7 @@
 			(pintype "passive")
 			(uuid "47a4f89c-f617-4df5-9f2a-e7a92ce94a20")
 		)
-		(pad "18" thru_hole oval
+		(pad "18" thru_hole circle
 			(at -2.54 -20.32 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3809,7 +3881,7 @@
 			(pintype "passive")
 			(uuid "a6e4b0d7-382c-4c9e-9a3d-fe7df1568216")
 		)
-		(pad "19" thru_hole oval
+		(pad "19" thru_hole circle
 			(at 0 -22.86 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3820,7 +3892,7 @@
 			(pintype "passive")
 			(uuid "e306e2f5-679b-4558-9ea4-8f1fa6f6504c")
 		)
-		(pad "20" thru_hole oval
+		(pad "20" thru_hole circle
 			(at -2.54 -22.86 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3831,7 +3903,7 @@
 			(pintype "passive")
 			(uuid "0b5c913d-ddd9-46c1-a6cf-06b0d70a2c66")
 		)
-		(pad "21" thru_hole oval
+		(pad "21" thru_hole circle
 			(at 0 -25.4 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3842,7 +3914,7 @@
 			(pintype "passive")
 			(uuid "0b836a6b-80f0-4880-ac7e-4f2911e75cf7")
 		)
-		(pad "22" thru_hole oval
+		(pad "22" thru_hole circle
 			(at -2.54 -25.4 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3853,7 +3925,7 @@
 			(pintype "passive")
 			(uuid "eaa3cf0c-2bba-42af-b303-6e33740de425")
 		)
-		(pad "23" thru_hole oval
+		(pad "23" thru_hole circle
 			(at 0 -27.94 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3864,7 +3936,7 @@
 			(pintype "passive")
 			(uuid "8aed6bfd-244a-4965-8367-cab288b677cc")
 		)
-		(pad "24" thru_hole oval
+		(pad "24" thru_hole circle
 			(at -2.54 -27.94 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3875,7 +3947,7 @@
 			(pintype "passive")
 			(uuid "c5c54499-1b7c-48c8-b02f-81a2663b56f0")
 		)
-		(pad "25" thru_hole oval
+		(pad "25" thru_hole circle
 			(at 0 -30.48 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3886,7 +3958,7 @@
 			(pintype "passive")
 			(uuid "05980f41-0849-4ef5-bf3e-40862aecf990")
 		)
-		(pad "26" thru_hole oval
+		(pad "26" thru_hole circle
 			(at -2.54 -30.48 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3897,7 +3969,7 @@
 			(pintype "passive")
 			(uuid "df80642b-b872-4a25-9ed3-e57708627c93")
 		)
-		(pad "27" thru_hole oval
+		(pad "27" thru_hole circle
 			(at 0 -33.02 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3908,7 +3980,7 @@
 			(pintype "passive")
 			(uuid "df4f06c1-3a15-43f2-8537-b7fb75e66cbe")
 		)
-		(pad "28" thru_hole oval
+		(pad "28" thru_hole circle
 			(at -2.54 -33.02 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3919,7 +3991,7 @@
 			(pintype "passive")
 			(uuid "78d95d5a-78d3-4960-ad7a-e4e761ff0e27")
 		)
-		(pad "29" thru_hole oval
+		(pad "29" thru_hole circle
 			(at 0 -35.56 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3930,7 +4002,7 @@
 			(pintype "passive")
 			(uuid "247a39fe-7fff-4cc8-bc67-dd70e1a0cb9d")
 		)
-		(pad "30" thru_hole oval
+		(pad "30" thru_hole circle
 			(at -2.54 -35.56 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3941,7 +4013,7 @@
 			(pintype "passive")
 			(uuid "17da6896-ca46-4d18-8326-9691a9951d62")
 		)
-		(pad "31" thru_hole oval
+		(pad "31" thru_hole circle
 			(at 0 -38.1 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3952,7 +4024,7 @@
 			(pintype "passive")
 			(uuid "e8cb6ee2-0961-40c5-99e6-f49c8b74d97a")
 		)
-		(pad "32" thru_hole oval
+		(pad "32" thru_hole circle
 			(at -2.54 -38.1 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3963,7 +4035,7 @@
 			(pintype "passive")
 			(uuid "8a511909-d0ac-464f-bdcc-46667cfeab20")
 		)
-		(pad "33" thru_hole oval
+		(pad "33" thru_hole circle
 			(at 0 -40.64 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3974,7 +4046,7 @@
 			(pintype "passive")
 			(uuid "33674475-1a85-4205-8853-b3b0427ece96")
 		)
-		(pad "34" thru_hole oval
+		(pad "34" thru_hole circle
 			(at -2.54 -40.64 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3985,7 +4057,7 @@
 			(pintype "passive")
 			(uuid "a2e424a2-951b-4c79-99e4-498981e70567")
 		)
-		(pad "35" thru_hole oval
+		(pad "35" thru_hole circle
 			(at 0 -43.18 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -3996,7 +4068,7 @@
 			(pintype "passive")
 			(uuid "c57c696f-5aab-4253-a4ea-e741da9cf7ca")
 		)
-		(pad "36" thru_hole oval
+		(pad "36" thru_hole circle
 			(at -2.54 -43.18 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -4007,7 +4079,7 @@
 			(pintype "passive")
 			(uuid "4fc43093-ab9d-44ee-b88e-349d0fd35daa")
 		)
-		(pad "37" thru_hole oval
+		(pad "37" thru_hole circle
 			(at 0 -45.72 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -4018,7 +4090,7 @@
 			(pintype "passive")
 			(uuid "ddbb02e9-d78f-4228-9055-cde4d69268b8")
 		)
-		(pad "38" thru_hole oval
+		(pad "38" thru_hole circle
 			(at -2.54 -45.72 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -4029,7 +4101,7 @@
 			(pintype "passive")
 			(uuid "8fa2d9b7-d1e7-41e2-b332-a99e0dc5301f")
 		)
-		(pad "39" thru_hole oval
+		(pad "39" thru_hole circle
 			(at 0 -48.26 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -4040,7 +4112,7 @@
 			(pintype "passive")
 			(uuid "ec2cac5f-8fb6-4f89-aeec-31b1f84fa69b")
 		)
-		(pad "40" thru_hole oval
+		(pad "40" thru_hole circle
 			(at -2.54 -48.26 270)
 			(size 1.7 1.7)
 			(drill 1)
@@ -4052,7 +4124,7 @@
 			(uuid "f91f8431-b2e1-470b-81cc-9238fbdf7500")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.wrl"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
