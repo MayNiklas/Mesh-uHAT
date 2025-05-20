@@ -313,6 +313,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8ffc8f60-99f6-40ca-a8da-a4effc9ab1fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/710b79a9-e261-4ccb-8efc-ce4836e704b4")
 		(sheetname "/")
@@ -1145,6 +1157,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d0f81ff7-943b-4599-b644-e9f0f189754c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "62f93f53-8299-433c-ba95-8f5e16d3ced9")
 			(effects
 				(font
 					(size 1.27 1.27)
