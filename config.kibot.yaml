@@ -1,6 +1,9 @@
 kibot:
   version: 1
 
+globals:
+  field_lcsc_part: LCSC
+
 outputs:
   - name: basic_ibom
     comment: Interactive HTML BoM
