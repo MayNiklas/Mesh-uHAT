@@ -8,11 +8,11 @@
 	)
 	(paper "A3")
 	(title_block
-		(title "${TITLE}")
-		(date "${DATE}")
-		(rev "${REVISION}")
-		(company "${COMPANY}")
-		(comment 1 "${COMMENT1}")
+		(title "Mesh-μHAT")
+		(date "2025-05-21")
+		(rev "1")
+		(company "MayNiklas")
+		(comment 1 "https://github.com/MayNiklas/Mesh-uHAT")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -5938,14 +5938,13 @@
 		(uuid "fca60233-ea1e-489e-a685-c8fb6788f150")
 	)
 	(gr_text "${TITLE} by ${COMPANY} (rev. ${REVISION})\n${COMMENT1}"
-		(at 107.2 99.4 0)
+		(at 106.9 99.4 0)
 		(layer "F.SilkS")
 		(uuid "5ce4a5d3-04f3-4f0a-8d00-af3c97976c2c")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.2)
-				(bold yes)
+				(size 0.8 0.8)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
