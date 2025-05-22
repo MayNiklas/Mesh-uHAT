@@ -30,6 +30,10 @@ fp-info-cache
 *.xml
 *.csv
 
+# JLCPCB
+jlcpcb/gerber/
+jlcpcb/production_files/
+
 # Backup files
 *_old
 *-bak
