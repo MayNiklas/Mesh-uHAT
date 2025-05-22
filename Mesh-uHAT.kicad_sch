@@ -6620,7 +6620,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CustomLibrary:PinSocket_2x20_P2.54mm_Vertical_SMD_top"
+		(property "Footprint" "CustomLibrary:CONN-SMD_FH-00369"
 			(at -57.15 74.93 0)
 			(effects
 				(font
