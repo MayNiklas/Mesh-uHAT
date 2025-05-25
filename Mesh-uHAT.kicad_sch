@@ -4178,12 +4178,6 @@
 		(uuid "1831fb37-1c5d-42c4-b898-151be6fca9dc")
 	)
 	(junction
-		(at 246.38 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1be9bf1e-8510-47b3-be5c-d7c57c38b812")
-	)
-	(junction
 		(at 227.33 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4286,6 +4280,12 @@
 		(uuid "777ee49e-a2fb-428e-9852-08e403d41edd")
 	)
 	(junction
+		(at 246.38 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e247a0e-484a-496f-b0fa-cfcf99b09a79")
+	)
+	(junction
 		(at 133.35 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4304,10 +4304,10 @@
 		(uuid "83e2cab4-8627-492f-a766-52c038131e0b")
 	)
 	(junction
-		(at 276.86 52.07)
+		(at 276.86 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8ba0b5a9-d5f8-4378-bcfe-3f059670b7b8")
+		(uuid "8bad9941-6b93-4011-b892-0ae597b9590f")
 	)
 	(junction
 		(at 93.98 165.1)
@@ -4885,7 +4885,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 39.37) (xy 246.38 52.07)
+			(xy 246.38 39.37) (xy 246.38 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5185,7 +5185,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 39.37) (xy 276.86 52.07)
+			(xy 276.86 39.37) (xy 276.86 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5685,7 +5685,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 52.07) (xy 276.86 54.61)
+			(xy 276.86 50.8) (xy 276.86 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5955,7 +5955,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 52.07) (xy 246.38 52.07)
+			(xy 259.08 50.8) (xy 246.38 50.8)
 		)
 		(stroke
 			(width 0)
@@ -6075,7 +6075,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 52.07) (xy 246.38 57.15)
+			(xy 246.38 50.8) (xy 246.38 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6145,7 +6145,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 52.07) (xy 276.86 52.07)
+			(xy 266.7 50.8) (xy 276.86 50.8)
 		)
 		(stroke
 			(width 0)
@@ -8294,7 +8294,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "345aa54b-b1d1-497a-9ec2-b8b752f3e834")
 		(property "Reference" "#PWR018"
 			(at 266.7 64.77 0)
@@ -8306,7 +8305,7 @@
 			)
 		)
 		(property "Value" "+3.3V-AMS1117"
-			(at 266.7 55.88 0)
+			(at 266.7 56.896 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9152,7 +9151,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 262.89 52.07 90)
+		(at 262.89 50.8 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9161,7 +9160,7 @@
 		(fields_autoplaced yes)
 		(uuid "6a8285ef-b6e0-4b1c-9bc3-9f2bd4e4b045")
 		(property "Reference" "C11"
-			(at 262.89 44.45 90)
+			(at 262.89 43.18 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9169,7 +9168,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 262.89 46.99 90)
+			(at 262.89 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9177,7 +9176,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 266.7 51.1048 0)
+			(at 266.7 49.8348 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9186,7 +9185,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 262.89 52.07 0)
+			(at 262.89 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9195,7 +9194,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 262.89 52.07 0)
+			(at 262.89 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9204,7 +9203,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 262.89 44.45 0)
+			(at 262.89 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
