@@ -192,7 +192,10 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.2,
+        0.5,
+        0.7
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -681,6 +684,10 @@
     [
       "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55",
       "Root"
+    ],
+    [
+      "32e1d677-2e18-498e-9120-58993b6e1589",
+      "Battery_Coin"
     ]
   ],
   "text_variables": {}
