@@ -10,5 +10,3 @@ A simple E22-900M22S Lora μHAT for the Raspberry Pi Zero.
 - [ ] clean up symbol and footprint for E22-900M22S
 - [ ] make sure there is enough clearance for the Header
 - [ ] add markings for LEDs
-- [ ] add markings for values (?)
-- [ ] add SVG
