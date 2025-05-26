@@ -2657,7 +2657,7 @@
 	(footprint "CustomLibrary:Meshtastic-Logo"
 		(layer "F.Cu")
 		(uuid "4e8e619c-e918-4175-a176-2aaaaabeb5b9")
-		(at 159.523053 77.705532)
+		(at 159.673053 77.705532)
 		(property "Reference" "REF**"
 			(at 0 -0.5 0)
 			(unlocked yes)
@@ -9330,13 +9330,14 @@
 		)
 	)
 	(gr_text "${TITLE} by ${COMPANY} (rev. ${REVISION})\n${COMMENT1}"
-		(at 106.9 99.4 0)
+		(at 158.3 93.4 90)
 		(layer "F.SilkS")
 		(uuid "5ce4a5d3-04f3-4f0a-8d00-af3c97976c2c")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
+				(size 0.5 0.5)
+				(thickness 0.1)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
