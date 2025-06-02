@@ -9136,6 +9136,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Raspberry Pi Zero 2 W with 40 pin male connector v4.step"
+			(offset
+				(xyz 10.25 -24.1 12)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 90)
+			)
+		)
 	)
 	(gr_line
 		(start 162 69.5)
