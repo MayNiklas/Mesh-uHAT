@@ -1,8 +1,21 @@
 kibot:
   version: 1
 
+preflight:
+  drc:
+    dont_stop: true
+    format: HTML,RPT,JSON,CSV
+  erc:
+    dont_stop: true
+    format: HTML,RPT,JSON,CSV
+
 globals:
   field_lcsc_part: LCSC
+
+import:
+  - file: JLCPCB
+    definitions:
+      _KIBOT_PLOT_FOOTPRINT_VALUES: true
 
 outputs:
   - name: basic_ibom

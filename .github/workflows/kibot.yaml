@@ -35,6 +35,7 @@ jobs:
         with:
           name: output
           path: output
+
       - name: Upload artifact (GitHub pages)
         uses: actions/upload-pages-artifact@v3
         with:
@@ -52,3 +53,29 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Release job
+  release:
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    needs: kibot
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Download output artifact
+        uses: actions/download-artifact@v5
+        with:
+          name: output
+          path: output
+
+      - name: Compress JLCPCB files
+        run: zip -r jlcpcb.zip output/JLCPCB
+
+      - name: Release
+        uses: softprops/action-gh-release@v2
+        if: github.ref_type == 'tag'
+        with:
+          files: |
+            output/Assembly/index.html
+            jlcpcb.zip
