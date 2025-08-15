@@ -27,6 +27,7 @@ jobs:
           fetch-depth: 0
       - uses: INTI-CMNB/KiBot@v2_k9
         with:
+          cache3D: YES
           config: config.kibot.yaml
           dir: output
           schema: "Mesh-uHAT.kicad_sch"
