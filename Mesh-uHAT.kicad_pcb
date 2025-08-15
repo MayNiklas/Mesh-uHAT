@@ -2494,7 +2494,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C15008"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2987,7 +2987,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C15008"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
