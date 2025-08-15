@@ -8390,15 +8390,6 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C16133"
-			(at 204.47 123.5709 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(pin "2"
 			(uuid "f74f663a-a424-4253-b6cc-d3d9c26ed1c9")
 		)
@@ -10562,15 +10553,6 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 119.38 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C16133"
-			(at 123.19 123.5709 0)
 			(effects
 				(font
 					(size 1.27 1.27)

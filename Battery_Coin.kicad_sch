@@ -515,6 +515,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C20606802"
+			(at 149.86 76.8984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d73df6c5-7f06-405f-a546-dd8295ad7864")
 		)
