@@ -894,7 +894,7 @@
 		(path "/a681c898-067c-4c92-bca7-30026c482171")
 		(sheetname "/")
 		(sheetfile "Mesh-uHAT.kicad_sch")
-		(attr smd dnp)
+		(attr smd exclude_from_bom dnp)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -1105,7 +1105,7 @@
 		(path "/7251bcdb-1039-4418-94c2-f2d1cd6fc3de")
 		(sheetname "/")
 		(sheetfile "Mesh-uHAT.kicad_sch")
-		(attr smd dnp)
+		(attr smd exclude_from_bom dnp)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
