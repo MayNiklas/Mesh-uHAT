@@ -2655,6 +2655,7 @@
 		)
 	)
 	(footprint "CustomLibrary:Meshtastic-Logo"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "4e8e619c-e918-4175-a176-2aaaaabeb5b9")
 		(at 159.673053 77.705532)
@@ -3784,6 +3785,7 @@
 		)
 	)
 	(footprint "CustomLibrary:DiodeSilkScreen"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "69d2c317-c118-4d3b-a7a2-fffeabc54662")
 		(at 101.288748 76.4625)
@@ -7094,6 +7096,7 @@
 		)
 	)
 	(footprint "CustomLibrary:DiodeSilkScreen"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "b38d4cb3-e2e4-4443-98c2-26f42e8db37c")
 		(at 101.588748 80.7625)
