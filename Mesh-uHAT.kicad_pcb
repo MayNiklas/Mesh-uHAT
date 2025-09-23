@@ -2711,7 +2711,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(fp_poly
 			(pts
 				(xy 1.527659 0.55702) (xy 0.655309 1.806866) (xy 0.482761 1.686409) (xy 1.355033 0.436562)
@@ -3841,7 +3841,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start -0.25 -0.25)
 			(end -0.25 0.25)
@@ -7152,7 +7152,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start -0.25 -0.25)
 			(end -0.25 0.25)
