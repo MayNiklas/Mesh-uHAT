@@ -8276,7 +8276,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "10k"
 			(at 228.6 41.9099 0)
 			(effects
 				(font
@@ -8312,7 +8312,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25804"
 			(at 228.6 39.3699 0)
 			(effects
 				(font
@@ -9983,7 +9983,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "10k"
 			(at 234.95 41.9099 0)
 			(effects
 				(font
@@ -10019,7 +10019,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25804"
 			(at 234.95 39.3699 0)
 			(effects
 				(font
