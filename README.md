@@ -1,12 +1,13 @@
 # Mesh-uHAT
 
 A simple E22-900M22S Lora μHAT for the Raspberry Pi Zero.
+Includes a DS3231MZ RTC.
 
 > [!CAUTION]
-> This board has not been physically tested yet, as I'm waiting for the PCBs to arrive.
+> This board is currently beeing physically tested.
 
 ## Todo
 
-- [ ] clean up symbol and footprint for E22-900M22S
-- [ ] make sure there is enough clearance for the Header
-- [ ] add markings for LEDs
+- [ ] TPS7A9101DSKR instead of AMS1117-3.3
+- [ ] Better footprint for battery holder (maybe different battery type)
+- [ ] Maybe using SMT headers
