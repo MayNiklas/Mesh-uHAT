@@ -9,5 +9,6 @@ Includes a DS3231MZ RTC.
 ## Todo
 
 - [ ] TPS7A9101DSKR instead of AMS1117-3.3
-- [ ] Better footprint for battery holder (maybe different battery type)
-- [ ] Maybe using SMT headers
+- [ ] Better footprint for battery holder (maybe a more common battery type)
+- [ ] Using SMT headers
+- [ ] Remove debug pads
