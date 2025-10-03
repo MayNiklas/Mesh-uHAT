@@ -9318,7 +9318,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Battery:BatteryHolder_LINX_BAT-HLD-012-SMT"
+		(property "Footprint" "CustomLibrary:BAT-SMD_MY-1220-03"
 			(at 240.03 112.776 90)
 			(effects
 				(font
