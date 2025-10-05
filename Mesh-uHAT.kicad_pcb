@@ -894,7 +894,7 @@
 		(path "/a681c898-067c-4c92-bca7-30026c482171")
 		(sheetname "/")
 		(sheetfile "Mesh-uHAT.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd dnp)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -1089,7 +1089,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C23162"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1105,7 +1105,7 @@
 		(path "/7251bcdb-1039-4418-94c2-f2d1cd6fc3de")
 		(sheetname "/")
 		(sheetfile "Mesh-uHAT.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd dnp)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -4245,7 +4245,7 @@
 		(path "/7e667781-31d9-4575-9b57-ede277207b1b")
 		(sheetname "/")
 		(sheetfile "Mesh-uHAT.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start -0.7 0.7)
 			(end -0.7 -0.7)
