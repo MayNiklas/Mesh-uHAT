@@ -10,7 +10,7 @@
 	(title_block
 		(title "Mesh-μHAT")
 		(date "2025-05-21")
-		(rev "1")
+		(rev "2")
 		(company "MayNiklas")
 		(comment 1 "https://github.com/MayNiklas/Mesh-uHAT")
 	)
