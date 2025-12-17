@@ -7800,7 +7800,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical"
+		(property "Footprint" "CustomLibrary:CONN-SMD_FH-00369"
 			(at -57.15 74.93 0)
 			(effects
 				(font
@@ -7827,7 +7827,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2977589"
+		(property "LCSC" "C2685115"
 			(at 67.31 22.4598 0)
 			(effects
 				(font
@@ -8300,7 +8300,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 241.3 26.6699 0)
 			(effects
 				(font
@@ -9135,7 +9135,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 137.16 124.4599 0)
 			(effects
 				(font
@@ -9700,7 +9700,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 262.89 43.18 0)
 			(effects
 				(font
@@ -11448,7 +11448,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 189.23 124.4599 0)
 			(effects
 				(font
