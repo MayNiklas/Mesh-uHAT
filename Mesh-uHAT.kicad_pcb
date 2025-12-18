@@ -184,7 +184,7 @@
 		(uuid "00000000-0000-0000-0000-00005a793e9f")
 		(at 132.5 73.5)
 		(property "Reference" "J1"
-			(at -2.23 -1.57 90)
+			(at -26 3.5 180)
 			(layer "F.SilkS")
 			(uuid "645f57e0-d3a1-498b-a0fb-ea3dba4f2877")
 			(effects
