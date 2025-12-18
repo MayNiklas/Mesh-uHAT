@@ -231,7 +231,7 @@
 			)
 		)
 		(property "LCSC" "C2685115"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2128,7 +2128,7 @@
 		(path "/a681c898-067c-4c92-bca7-30026c482171")
 		(sheetname "/")
 		(sheetfile "Mesh-uHAT.kicad_sch")
-		(attr smd dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -2339,7 +2339,7 @@
 		(path "/7251bcdb-1039-4418-94c2-f2d1cd6fc3de")
 		(sheetname "/")
 		(sheetfile "Mesh-uHAT.kicad_sch")
-		(attr smd dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -2746,7 +2746,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4850,7 +4850,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6581,7 +6581,7 @@
 			(net 2 "VBAT")
 			(pinfunction "+")
 			(pintype "passive")
-			(uuid "6d0e8f24-41e5-497f-90f4-298a85bb9be6")
+			(uuid "a79a8cf4-d1fc-463d-b636-5bf856a65bd5")
 		)
 		(pad "2" smd circle
 			(at 0 0 180)
@@ -6657,7 +6657,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7070,7 +7070,7 @@
 			(net 30 "+3.3V-AMS1117")
 			(pinfunction "VO")
 			(pintype "power_out")
-			(uuid "9ed8e0fd-5a2b-4b91-b9f6-5ec54c905798")
+			(uuid "1a241074-c479-40bc-a148-0710d520d67a")
 		)
 		(pad "3" smd roundrect
 			(at -3.15 2.3 270)
@@ -7394,7 +7394,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
