@@ -1409,9 +1409,141 @@
 				(xyz 180 0 0)
 			)
 		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Standoff_M2.5_MaleFemale_H14.step"
+			(offset
+				(xyz -29 0 -15.6)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Screw_M2.5x5_SocketHead.step"
+			(offset
+				(xyz -29 0 -17.2)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Nut_M2.5_Hex.step"
+			(offset
+				(xyz -29 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Standoff_M2.5_MaleFemale_H14.step"
+			(offset
+				(xyz -29 -23 -15.6)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Screw_M2.5x5_SocketHead.step"
+			(offset
+				(xyz -29 -23 -17.2)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Nut_M2.5_Hex.step"
+			(offset
+				(xyz -29 -23 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Standoff_M2.5_MaleFemale_H14.step"
+			(offset
+				(xyz 29 0 -15.6)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Screw_M2.5x5_SocketHead.step"
+			(offset
+				(xyz 29 0 -17.2)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Nut_M2.5_Hex.step"
+			(offset
+				(xyz 29 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Standoff_M2.5_MaleFemale_H14.step"
+			(offset
+				(xyz 29 -23 -15.6)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Screw_M2.5x5_SocketHead.step"
+			(offset
+				(xyz 29 -23 -17.2)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/Nut_M2.5_Hex.step"
+			(offset
+				(xyz 29 -23 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 		(model "${KIPRJMOD}/CustomLibrary.pretty/Raspberry Pi Zero 2 W with 40 pin male connector v4.step"
 			(offset
-				(xyz -0.1 -11.6 -16.35)
+				(xyz 0 -11.5 -16.4)
 			)
 			(scale
 				(xyz 1 1 1)
