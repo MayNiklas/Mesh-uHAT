@@ -1398,9 +1398,20 @@
 				(xyz -0 -0 180)
 			)
 		)
+		(model "${KIPRJMOD}/CustomLibrary.pretty/HDR-TH_40P-P2.54-V-F-R2-C20-S2.54_PC104_C35165.wrl"
+			(offset
+				(xyz 0 0 -8.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 180 0 0)
+			)
+		)
 		(model "${KIPRJMOD}/CustomLibrary.pretty/Raspberry Pi Zero 2 W with 40 pin male connector v4.step"
 			(offset
-				(xyz -0.1 -11.6 -6.5)
+				(xyz -0.1 -11.6 -16.35)
 			)
 			(scale
 				(xyz 1 1 1)
