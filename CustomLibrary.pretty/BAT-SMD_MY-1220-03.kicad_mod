@@ -182,6 +182,17 @@
 		(uuid "9f6f89ad-240b-48e6-8133-18bcce7b3836")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/CustomLibrary.pretty/Battery_CR1220.step"
+		(offset
+			(xyz 0 -0.35 0.05)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 	(model "${KIPRJMOD}/CustomLibrary.pretty/BAT-SMD_MY-1220-03.wrl"
 		(offset
 			(xyz -0 0.08 3.2)

@@ -40,3 +40,4 @@ jlcpcb/
 # KiBot
 .cache/
 Generated/
+output/
